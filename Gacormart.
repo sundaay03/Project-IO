@@ -137,11 +137,11 @@
             </div>
             
             <div class="hidden md:flex space-x-8">
-                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Beranda</a>
-                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Produk</a>
-                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Promo</a>
-                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Tentang Kami</a>
-                <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Kontak</a>
+                <a href="#berandatoko" class="text-gray-700 hover:text-blue-600 font-medium">Beranda</a>
+                <a href="#produktoko" class="text-gray-700 hover:text-blue-600 font-medium">Produk</a>
+                <a href="#promo" class="text-gray-700 hover:text-blue-600 font-medium">Promo</a>
+                <a href="#tentangkamitoko" class="text-gray-700 hover:text-blue-600 font-medium">Tentang Kami</a>
+                <a href="#kontaktoko" class="text-gray-700 hover:text-blue-600 font-medium">Kontak</a>
             </div>
             
             <div class="flex items-center space-x-4">
@@ -171,8 +171,8 @@
     </header>
 
     <!-- Hero Section -->
-    <section class="hero-section">
-        <div class="px-4">
+    <section  class="hero-section">
+        <div id="berandatoko" class="px-4">
             <h2 class="text-4xl md:text-5xl font-bold mb-4">Belanja Segar Setiap Hari</h2>
             <p class="text-xl mb-8">Dapatkan produk terbaik dengan harga terjangkau hanya di GacorMart</p>
             <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 transform hover:scale-105">
@@ -182,8 +182,8 @@
     </section>
 
     <!-- Categories Section -->
-    <section class="py-12 bg-white">
-        <div class="container mx-auto px-4">
+    <section  class="py-12 bg-white">
+        <div  class="container mx-auto px-4">
             <h2 class="text-3xl font-bold text-center mb-10">Kategori Produk</h2>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
                 <div class="category-card text-center p-6 rounded-lg bg-gray-50 hover:bg-blue-50 transition cursor-pointer">
@@ -218,7 +218,7 @@
     </section>
 
     <!-- Featured Products -->
-    <section class="py-12 bg-gray-50">
+    <section id="produktoko" class="py-12 bg-gray-50">
         <div class="container mx-auto px-4">
             <h2 class="text-3xl font-bold text-center mb-10">Produk Terbaru</h2>
             
@@ -325,7 +325,7 @@
     </section>
 
     <!-- Special Offers -->
-    <section class="py-12 bg-blue-600 text-white">
+    <section id="promo" class="py-12 bg-blue-600 text-white">
         <div class="container mx-auto px-4">
             <h2 class="text-3xl font-bold text-center mb-10">Penawaran Spesial</h2>
             
@@ -421,8 +421,23 @@
         </div>
     </section>
 
+    <!-- Tentang Kami -->
+<section id="tentangkamitoko" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <h2 class="text-3xl font-bold mb-8">Tentang Kami</h2>
+    <p class="text-gray-600 mb-6 leading-relaxed">
+      <b>GACORMART</b> adalah perusahaan ritel digital yang berfokus menyediakan kebutuhan sehari-hari masyarakat 
+      dengan kualitas terbaik dan harga terjangkau. Kami berkomitmen menghadirkan produk segar langsung dari 
+      petani dan produsen lokal, sehingga pelanggan dapat belanja dengan lebih mudah, hemat, dan praktis.
+    </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
     <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-12">
+    <footer id="kontaktoko" class="bg-gray-800 text-white py-12">
         <div class="container mx-auto px-4">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
                 <div>
